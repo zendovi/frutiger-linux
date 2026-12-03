@@ -1,0 +1,21 @@
+[module]
+id = "audio"
+name = "Audio System"
+description = "Audio infrastructure"
+enabled_by_default = true
+
+[packages]
+required = [
+    "pipewire",
+    "pipewire-audio",
+    "pipewire-pulse",
+    "wireplumber"
+]
+
+[systemd]
+scope = "user"
+enable = [
+    "pipewire.socket",
+    "pipewire-pulse.socket"
+]
+disable = []

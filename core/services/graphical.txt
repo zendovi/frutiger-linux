@@ -1,0 +1,4 @@
+greetd
+polkit
+pipewire
+wireplumber

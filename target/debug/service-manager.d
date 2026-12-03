@@ -1,0 +1,1 @@
+C:\Users\User\frutiger_linux\target\debug\service-manager.exe: C:\Users\User\frutiger_linux\core\service-manager\src\discovery.rs C:\Users\User\frutiger_linux\core\service-manager\src\main.rs C:\Users\User\frutiger_linux\core\service-manager\src\manifest.rs C:\Users\User\frutiger_linux\core\service-manager\src\validator.rs

@@ -1,0 +1,1 @@
+C:\Users\User\frutiger_linux\target\debug\aeroman.exe: C:\Users\User\frutiger_linux\aeroman\src\cli.rs C:\Users\User\frutiger_linux\aeroman\src\commands.rs C:\Users\User\frutiger_linux\aeroman\src\main.rs
