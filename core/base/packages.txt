@@ -1,7 +1,0 @@
-#Frutiger Linux - Base packages
-
-base
-linux
-linux-firmware
-sudo
-networkmanager

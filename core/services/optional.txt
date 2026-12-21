@@ -1,4 +1,0 @@
-bluez
-cups
-avahi
-openssh

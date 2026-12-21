@@ -1,4 +1,0 @@
-systemd
-systemd-logind
-dbus-broker
-NetworkManager
